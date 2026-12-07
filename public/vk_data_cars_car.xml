@@ -9,10 +9,10 @@
       <year>2026</year>
       <vin>EELW94U90TG139561</vin>
       <price>3099000</price>
-      <sale_price>2530000</sale_price>
+      <sale_price>2489000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>569000</max_benefit>
+      <max_benefit>610000</max_benefit>
       <availability>В наличии</availability>
       <description>Автомобиль Москвич М70, Драйв, 1.5 AMT (150 л.с.), 2026 г.</description>
       <images>
@@ -28,6 +28,7 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG139561/9/full.webp?v=eb26bd04441d</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG139561/10/full.webp?v=7b6793de803f</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG139561/11/full.webp?v=d5e050f35874</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG139561/12/full.webp?v=a178066cb1b8</image>
       </images>
     </car>
     <car>
@@ -57,6 +58,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG157090/9/full.webp?v=33795546b8d3</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG157090/10/full.webp?v=f5469c374ce1</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG157090/11/full.webp?v=08acb294235d</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG157090/12/full.webp?v=a31f0dbc9e53</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG157090/13/full.webp?v=6a84d472a23d</image>
       </images>
     </car>
     <car>
@@ -87,6 +90,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U92TG138248/9/full.webp?v=0f3af3a5a324</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U92TG138248/10/full.webp?v=88e0a8c335c7</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U92TG138248/11/full.webp?v=b7b5c11ec707</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U92TG138248/12/full.webp?v=81e29283e900</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U92TG138248/13/full.webp?v=0b4350e4a57d</image>
       </images>
     </car>
     <car>
@@ -116,6 +121,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U95TG066249/9/full.webp?v=4a0bf8567d4e</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U95TG066249/10/full.webp?v=6ed4f6d3450d</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U95TG066249/11/full.webp?v=6c077e76ad6c</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U95TG066249/12/full.webp?v=179b529fcac4</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U95TG066249/13/full.webp?v=f028c6a173a2</image>
       </images>
     </car>
     <car>
@@ -147,10 +154,10 @@
       <year>2026</year>
       <vin>EELW94U9XTG115977</vin>
       <price>3099000</price>
-      <sale_price>2530000</sale_price>
+      <sale_price>2489000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>569000</max_benefit>
+      <max_benefit>610000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Москвич М70, Драйв, 1.5 AMT (150 л.с.), 2026 г., белый</description>
@@ -167,6 +174,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U9XTG115977/9/full.webp?v=bbe92d2c03d9</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U9XTG115977/10/full.webp?v=76464985d6c9</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U9XTG115977/11/full.webp?v=49977ce75e42</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U9XTG115977/12/full.webp?v=f94d5d62d5e2</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U9XTG115977/13/full.webp?v=81f1d3b87d2d</image>
       </images>
     </car>
     <car>
@@ -197,6 +206,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W91TG089461/9/full.webp?v=d86603120b8b</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W91TG089461/10/full.webp?v=d0cd32c5f511</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W91TG089461/11/full.webp?v=9cbc1d0fd9e5</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W91TG089461/12/full.webp?v=c26bdd09954f</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W91TG089461/13/full.webp?v=28af87b601bd</image>
       </images>
     </car>
     <car>
@@ -227,6 +238,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W99TG078093/9/full.webp?v=59d9df7cec3b</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W99TG078093/10/full.webp?v=36e4468b25fb</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W99TG078093/11/full.webp?v=baa44e38437a</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W99TG078093/12/full.webp?v=4d02092f0a1a</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W99TG078093/13/full.webp?v=f26183abc7bf</image>
       </images>
     </car>
     <car>
@@ -287,36 +300,6 @@
       </images>
     </car>
     <car>
-      <unique_id>X7LJA13BAC1041159</unique_id>
-      <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standart-telematics-my26-red-black-roof-2026/</url>
-      <mark_id>Москвич</mark_id>
-      <folder_id>3</folder_id>
-      <year>2026</year>
-      <vin>X7LJA13BAC1041159</vin>
-      <price>2190000</price>
-      <sale_price>1780000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>410000</max_benefit>
-      <color>красный</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 CVT (136 л.с.), 2026 г., красный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/0/full.webp?v=ee4238225b0e</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/1/full.webp?v=dda22eabb9eb</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/2/full.webp?v=d54a2bc15e6d</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/3/full.webp?v=09dbfa093f1c</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/4/full.webp?v=9ea59ce1df79</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/5/full.webp?v=b834d947f0ee</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/6/full.webp?v=9bbd9b2f0a08</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/7/full.webp?v=a726179c2a41</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/8/full.webp?v=8dcafb7f0740</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/9/full.webp?v=5c518d041173</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/10/full.webp?v=bc37593a022b</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1041159/11/full.webp?v=c2b04ebcc794</image>
-      </images>
-    </car>
-    <car>
       <unique_id>X7LJA13BAC1042216</unique_id>
       <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standart-telematics-my26-white-black-roof-2026/</url>
       <mark_id>Москвич</mark_id>
@@ -344,36 +327,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042216/9/full.webp?v=7154980830dc</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042216/10/full.webp?v=c90f75272748</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042216/11/full.webp?v=f00f1a0d39b4</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>X7LJA13BAC1042349</unique_id>
-      <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standart-telematics-my26-white-black-roof-2026/</url>
-      <mark_id>Москвич</mark_id>
-      <folder_id>3</folder_id>
-      <year>2026</year>
-      <vin>X7LJA13BAC1042349</vin>
-      <price>2190000</price>
-      <sale_price>1780000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>410000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 CVT (136 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/0/full.webp?v=e1df8773fd59</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/1/full.webp?v=f4fc58ef92ac</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/2/full.webp?v=accd3422ff6f</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/3/full.webp?v=000475fc7c68</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/4/full.webp?v=56789fede1c6</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/5/full.webp?v=d779a906f866</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/6/full.webp?v=72d7701c2b14</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/7/full.webp?v=b0d1bfbda52a</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/8/full.webp?v=8114c44b8d4f</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/9/full.webp?v=77f7319f0684</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/10/full.webp?v=4ed5fd3a829b</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042349/11/full.webp?v=5ff201b24a74</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042216/12/full.webp?v=75394d155006</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1042216/13/full.webp?v=214f04667ab2</image>
       </images>
     </car>
     <car>
@@ -430,6 +385,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044577/8/full.webp?v=5ecc4175f0c4</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044577/9/full.webp?v=f713068721ef</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044577/10/full.webp?v=b3beadbfcc75</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044577/11/full.webp?v=1bf5be81124c</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044577/12/full.webp?v=8e3a502de142</image>
       </images>
     </car>
     <car>
@@ -511,62 +468,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048285/7/full.webp?v=a599ca12c931</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048285/8/full.webp?v=6a7c4e0dd207</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048285/9/full.webp?v=c0ed60b97dd2</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>X7LJA13BAC1048330</unique_id>
-      <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standart-telematics-my26-grey-black-roof-2026/</url>
-      <mark_id>Москвич</mark_id>
-      <folder_id>3</folder_id>
-      <year>2026</year>
-      <vin>X7LJA13BAC1048330</vin>
-      <price>2150000</price>
-      <sale_price>1740000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>410000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 CVT (136 л.с.), 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/0/full.webp?v=493081326dcb</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/1/full.webp?v=3e17607afe90</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/2/full.webp?v=878deaf365f8</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/3/full.webp?v=e0d5615b3c0e</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/4/full.webp?v=a41ad636e32b</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/5/full.webp?v=d3ca2fbaefbe</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/6/full.webp?v=16ee76148124</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/7/full.webp?v=e8642f064e3f</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048330/8/full.webp?v=0bdba7a79fa7</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>X7LJA13BAM1041946</unique_id>
-      <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standart-telematics-my26-white-black-roof-2026/</url>
-      <mark_id>Москвич</mark_id>
-      <folder_id>3</folder_id>
-      <year>2026</year>
-      <vin>X7LJA13BAM1041946</vin>
-      <price>2098000</price>
-      <sale_price>1688000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>410000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 MT (136 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/0/full.webp?v=46597d9af889</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/0/full.webp?v=ff501b8301f8</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/2/full.webp?v=5f95f9a0b2ca</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/3/full.webp?v=73b64956e2a2</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/4/full.webp?v=403ecbcb8c6e</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/5/full.webp?v=e8af3ec109b0</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/6/full.webp?v=1e7c5096476d</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/7/full.webp?v=d9e747658ea3</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/8/full.webp?v=f566610a0f81</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/9/full.webp?v=dad5d580f088</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1041946/10/full.webp?v=eb4b21070fed</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048285/10/full.webp?v=dc64907aea22</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1048285/11/full.webp?v=e43c9d8da004</image>
       </images>
     </car>
     <car>
@@ -577,10 +480,10 @@
       <year>2026</year>
       <vin>X7LJA13BAM1043557</vin>
       <price>2040000</price>
-      <sale_price>1630000</sale_price>
+      <sale_price>1454000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>410000</max_benefit>
+      <max_benefit>586000</max_benefit>
       <color>белый</color>
       <availability>В наличии</availability>
       <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 MT (136 л.с.), 2026 г., белый</description>
@@ -597,66 +500,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1043557/9/full.webp?v=dd9507cf594a</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1043557/10/full.webp?v=90f4efa6d456</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1043557/11/full.webp?v=c631a75c65f8</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>X7LJA13BAM1044466</unique_id>
-      <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standart-telematics-my26-white-black-roof-2026/</url>
-      <mark_id>Москвич</mark_id>
-      <folder_id>3</folder_id>
-      <year>2026</year>
-      <vin>X7LJA13BAM1044466</vin>
-      <price>2077674</price>
-      <sale_price>1667674</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>410000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 MT (136 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/0/full.webp?v=ad3bc0ce913f</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/1/full.webp?v=3dc3e254f096</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/2/full.webp?v=20aa50d17fa0</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/3/full.webp?v=09a25f43953e</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/4/full.webp?v=a1ca89d987f0</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/5/full.webp?v=83403b701748</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/6/full.webp?v=470a724bcab7</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/7/full.webp?v=5df596253240</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/8/full.webp?v=b04ea13ae0a0</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/9/full.webp?v=2ef55a2b998b</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/10/full.webp?v=f2d084a1534f</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044466/11/full.webp?v=6d3bcfc65077</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>X7LJA13BAM1044469</unique_id>
-      <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standart-telematics-my26-white-black-roof-2026/</url>
-      <mark_id>Москвич</mark_id>
-      <folder_id>3</folder_id>
-      <year>2026</year>
-      <vin>X7LJA13BAM1044469</vin>
-      <price>2070250</price>
-      <sale_price>1660250</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>410000</max_benefit>
-      <color>белый</color>
-      <availability>В наличии</availability>
-      <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 MT (136 л.с.), 2026 г., белый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/0/full.webp?v=6589e72d3f57</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/1/full.webp?v=6f3e7401b0d7</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/2/full.webp?v=5d958638e7df</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/3/full.webp?v=a0a3d531459c</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/4/full.webp?v=d3d0d85c3be3</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/5/full.webp?v=c33331fe8032</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/6/full.webp?v=e41a26ebf538</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/7/full.webp?v=98d6bd64ed81</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/8/full.webp?v=f536cb408c1d</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/9/full.webp?v=eec6b26445a3</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/10/full.webp?v=d39c7c88c856</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044469/11/full.webp?v=281e6cc833b6</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1043557/12/full.webp?v=680b5a12be1f</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1043557/13/full.webp?v=b156429ea792</image>
       </images>
     </car>
     <car>
@@ -687,6 +532,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036289/9/full.webp?v=02900e0b5dd3</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036289/10/full.webp?v=f111b42d97de</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036289/11/full.webp?v=ca069df5e213</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036289/12/full.webp?v=a2c353bd6487</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036289/13/full.webp?v=569a4a0cabda</image>
       </images>
     </car>
     <car>
@@ -717,6 +564,8 @@
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036884/9/full.webp?v=593cfb0a7b38</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036884/10/full.webp?v=280d3edb7cd8</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036884/11/full.webp?v=380e325c96ba</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036884/12/full.webp?v=00abb00a0776</image>
+        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036884/13/full.webp?v=1aa8ef0b84a5</image>
       </images>
     </car>
   </cars>
