@@ -370,36 +370,13 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>X7LJA13BAM1043557</id>
-    <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standart-telematics-my26-white-black-roof-2026/</link>
-    <brand>Москвич</brand>
-    <model>3</model>
-    <year>2026</year>
-    <title>Москвич 3 Стандарт Телематика MY26 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1043557/0/full.webp?v=4942d70098fb</image_link>
-    <price>2040000 RUB</price>
-    <sale_price>1454000 RUB</sale_price>
-    <min_price>1454000 RUB</min_price>
-    <max_price>2040000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 MT (136 л.с.), 2026 г.</description>
-    <exterior_color>Белый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>X7LJA13BAM1043557</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>X7LJA15BAC1036289</id>
     <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-comfort-telematics-white-black-roof-2026/</link>
     <brand>Москвич</brand>
     <model>3</model>
     <year>2026</year>
     <title>Москвич 3 Комфорт Телематика 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036289/0/full.webp?v=a85fd7f4f0d9</image_link>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA15BAC1036289/0/full.webp?v=6be48baf4ed4</image_link>
     <price>2280000 RUB</price>
     <sale_price>1870000 RUB</sale_price>
     <min_price>1870000 RUB</min_price>
