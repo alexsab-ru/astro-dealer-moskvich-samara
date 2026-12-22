@@ -304,14 +304,7 @@
       <availability>В наличии</availability>
       <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 CVT (136 л.с.), 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/0/full.webp?v=5345bea88056</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/1/full.webp?v=1b5aa048e03a</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/2/full.webp?v=7e10d9d5eecd</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/3/full.webp?v=fa88ddcaf197</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/4/full.webp?v=61ab68668c86</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/5/full.webp?v=cac18d0cedb1</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/6/full.webp?v=3e3dc80ca62b</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/7/full.webp?v=43f011dcee0b</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/8/full.webp?v=dc7ff95fd9a9</image>
       </images>
     </car>
@@ -361,14 +354,7 @@
       <availability>В наличии</availability>
       <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 CVT (136 л.с.), 2026 г., серый</description>
       <images>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/0/full.webp?v=7794b5451841</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/1/full.webp?v=271d63ad2888</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/2/full.webp?v=ed08c0980c86</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/3/full.webp?v=b31afc40114c</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/4/full.webp?v=320a1e67bfbe</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/5/full.webp?v=aebaa8314d30</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/6/full.webp?v=466b9e8a5de4</image>
-        <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/7/full.webp?v=6eabba710596</image>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/8/full.webp?v=9090fa7eea43</image>
       </images>
     </car>
@@ -406,7 +392,7 @@
     </car>
     <car>
       <unique_id>X7LJA13BAM1044609</unique_id>
-      <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standard-plus-grey-black-roof-2026/</url>
+      <url>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standard-plus-grey-black-roof-2026/</url>
       <mark_id>Москвич</mark_id>
       <folder_id>3</folder_id>
       <year>2026</year>
@@ -418,7 +404,7 @@
       <max_benefit>586000</max_benefit>
       <color>серый</color>
       <availability>В наличии</availability>
-      <description>Автомобиль Москвич 3, Стандарт плюс, 1.5 CVT (136 л.с.), 2026 г., серый</description>
+      <description>Автомобиль Москвич 3, Стандарт плюс, 1.5 MT (136 л.с.), 2026 г., серый</description>
       <images>
         <image>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044609/10/full.webp?v=c9b75c928208</image>
       </images>

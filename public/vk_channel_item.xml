@@ -215,7 +215,7 @@
     <model>3</model>
     <year>2026</year>
     <title>Москвич 3 Стандарт Телематика MY26 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/0/full.webp?v=5345bea88056</image_link>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/6/full.webp?v=3e3dc80ca62b</image_link>
     <price>2150000 RUB</price>
     <sale_price>1740000 RUB</sale_price>
     <min_price>1740000 RUB</min_price>
@@ -261,7 +261,7 @@
     <model>3</model>
     <year>2026</year>
     <title>Москвич 3 Стандарт Телематика MY26 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/0/full.webp?v=7794b5451841</image_link>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/6/full.webp?v=466b9e8a5de4</image_link>
     <price>2150000 RUB</price>
     <sale_price>1740000 RUB</sale_price>
     <min_price>1740000 RUB</min_price>
@@ -302,7 +302,7 @@
   </item>
   <item>
     <id>X7LJA13BAM1044609</id>
-    <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standard-plus-grey-black-roof-2026/</link>
+    <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standard-plus-grey-black-roof-2026/</link>
     <brand>Москвич</brand>
     <model>3</model>
     <year>2026</year>
@@ -313,7 +313,7 @@
     <min_price>1454000 RUB</min_price>
     <max_price>2040000 RUB</max_price>
     <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Москвич 3, Стандарт плюс, 1.5 CVT (136 л.с.), 2026 г.</description>
+    <description>Автомобиль Москвич 3, Стандарт плюс, 1.5 MT (136 л.с.), 2026 г.</description>
     <exterior_color>Серый</exterior_color>
     <mileage>
       <value>0</value>
