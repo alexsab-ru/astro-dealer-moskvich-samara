@@ -94,6 +94,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>EELW94U95TG107043</id>
+    <link>https://cars.moskvich-samara.ru/cars/moskvich-m70-15-amt-150-hp-adventure-black-2026/</link>
+    <brand>Москвич</brand>
+    <model>М70</model>
+    <year>2026</year>
+    <title>Москвич М70 Драйв 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U95TG107043/0/full.webp?v=83bca1eceece</image_link>
+    <price>3099000 RUB</price>
+    <sale_price>2530000 RUB</sale_price>
+    <min_price>2530000 RUB</min_price>
+    <max_price>3099000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Москвич М70, Драйв, 1.5 AMT (150 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EELW94U95TG107043</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>EELW94U9XTG115977</id>
     <link>https://cars.moskvich-samara.ru/cars/moskvich-m70-15-amt-150-hp-adventure-white-2026/</link>
     <brand>Москвич</brand>
@@ -136,6 +159,29 @@
       <unit>KM</unit>
     </mileage>
     <vin>EELW94W91TG089461</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>EELW94W99TG078093</id>
+    <link>https://cars.moskvich-samara.ru/cars/moskvich-m70-20-at-200-hp-ultra-black-2026/</link>
+    <brand>Москвич</brand>
+    <model>М70</model>
+    <year>2026</year>
+    <title>Москвич М70 Ультра 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94W99TG078093/0/full.webp?v=9e61a60912ad</image_link>
+    <price>3499000 RUB</price>
+    <sale_price>2939000 RUB</sale_price>
+    <min_price>2939000 RUB</min_price>
+    <max_price>3499000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Москвич М70, Ультра, 2.0 AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>EELW94W99TG078093</vin>
     <availability>в наличии</availability>
     <vehicle_type>car_truck</vehicle_type>
   </item>
@@ -186,6 +232,29 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>X7LJA13BAC1043924</id>
+    <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standart-telematics-my26-grey-black-roof-2026/</link>
+    <brand>Москвич</brand>
+    <model>3</model>
+    <year>2026</year>
+    <title>Москвич 3 Стандарт Телематика MY26 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1043924/0/full.webp?v=fd6149bd4639</image_link>
+    <price>2150000 RUB</price>
+    <sale_price>1740000 RUB</sale_price>
+    <min_price>1740000 RUB</min_price>
+    <max_price>2150000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 CVT (136 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>X7LJA13BAC1043924</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>X7LJA13BAC1044577</id>
     <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standart-telematics-my26-blue-black-roof-2026/</link>
     <brand>Москвич</brand>
@@ -209,13 +278,36 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>X7LJA13BAC1044739</id>
+    <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standart-telematics-my26-grey-black-roof-2026/</link>
+    <brand>Москвич</brand>
+    <model>3</model>
+    <year>2026</year>
+    <title>Москвич 3 Стандарт Телематика MY26 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044739/0/full.webp?v=0efec40db019</image_link>
+    <price>2150000 RUB</price>
+    <sale_price>1740000 RUB</sale_price>
+    <min_price>1740000 RUB</min_price>
+    <max_price>2150000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 CVT (136 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>X7LJA13BAC1044739</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>X7LJA13BAC1044970</id>
     <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-cvt-136-hp-standart-telematics-my26-grey-black-roof-2026/</link>
     <brand>Москвич</brand>
     <model>3</model>
     <year>2026</year>
     <title>Москвич 3 Стандарт Телематика MY26 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044970/6/full.webp?v=775a473fcb39</image_link>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAC1044970/0/full.webp?v=a17db73494c5</image_link>
     <price>2150000 RUB</price>
     <sale_price>1740000 RUB</sale_price>
     <min_price>1740000 RUB</min_price>
@@ -255,13 +347,36 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>X7LJA13BAM1044529</id>
+    <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standard-plus-grey-black-roof-2026/</link>
+    <brand>Москвич</brand>
+    <model>3</model>
+    <year>2026</year>
+    <title>Москвич 3 Стандарт плюс 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044529/0/full.webp?v=bd058b2f31e7</image_link>
+    <price>2040000 RUB</price>
+    <sale_price>1454000 RUB</sale_price>
+    <min_price>1454000 RUB</min_price>
+    <max_price>2040000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Москвич 3, Стандарт плюс, 1.5 MT (136 л.с.), 2026 г.</description>
+    <exterior_color>Серый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>X7LJA13BAM1044529</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>X7LJA13BAM1044609</id>
     <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standard-plus-grey-black-roof-2026/</link>
     <brand>Москвич</brand>
     <model>3</model>
     <year>2026</year>
     <title>Москвич 3 Стандарт плюс 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044609/8/full.webp?v=521b0e21aeb2</image_link>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1044609/0/full.webp?v=24a0b8ed6930</image_link>
     <price>2040000 RUB</price>
     <sale_price>1454000 RUB</sale_price>
     <min_price>1454000 RUB</min_price>
@@ -284,7 +399,7 @@
     <model>3</model>
     <year>2026</year>
     <title>Москвич 3 Стандарт плюс 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1046576/17/full.webp?v=03969d1dc29d</image_link>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1046576/0/full.webp?v=a901e224e4a2</image_link>
     <price>2040000 RUB</price>
     <sale_price>1454000 RUB</sale_price>
     <min_price>1454000 RUB</min_price>
@@ -301,13 +416,59 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>X7LJA13BAM1046736</id>
+    <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standart-telematics-my26-white-black-roof-2026/</link>
+    <brand>Москвич</brand>
+    <model>3</model>
+    <year>2026</year>
+    <title>Москвич 3 Стандарт Телематика MY26 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1046736/0/full.webp?v=505a221fa5e6</image_link>
+    <price>2060000 RUB</price>
+    <sale_price>1474000 RUB</sale_price>
+    <min_price>1474000 RUB</min_price>
+    <max_price>2060000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 MT (136 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>X7LJA13BAM1046736</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>X7LJA13BAM1046746</id>
+    <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standart-telematics-my26-white-black-roof-2026/</link>
+    <brand>Москвич</brand>
+    <model>3</model>
+    <year>2026</year>
+    <title>Москвич 3 Стандарт Телематика MY26 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1046746/0/full.webp?v=2a5e2ea31369</image_link>
+    <price>2060000 RUB</price>
+    <sale_price>1474000 RUB</sale_price>
+    <min_price>1474000 RUB</min_price>
+    <max_price>2060000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Москвич 3, Стандарт Телематика MY26, 1.5 MT (136 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <vin>X7LJA13BAM1046746</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>X7LJA13BAM1046763</id>
     <link>https://cars.moskvich-samara.ru/cars/moskvich-3-15-mt-136-hp-standard-plus-white-black-roof-2026/</link>
     <brand>Москвич</brand>
     <model>3</model>
     <year>2026</year>
     <title>Москвич 3 Стандарт плюс 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1046763/5/full.webp?v=10a988bd39e0</image_link>
+    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/X7LJA13BAM1046763/0/full.webp?v=a43921339efc</image_link>
     <price>2040000 RUB</price>
     <sale_price>1454000 RUB</sale_price>
     <min_price>1454000 RUB</min_price>
