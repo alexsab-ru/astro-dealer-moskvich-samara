@@ -25,29 +25,6 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
-    <id>EELW94U90TG157090</id>
-    <link>https://cars.moskvich-samara.ru/cars/moskvich-m70-15-amt-150-hp-adventure-gray-2026/</link>
-    <brand>Москвич</brand>
-    <model>М70</model>
-    <year>2026</year>
-    <title>Москвич М70 Драйв 2026</title>
-    <image_link>https://img.upspace.ru/cars/cars.moskvich-samara.ru/new/EELW94U90TG157090/0/full.webp?v=9724879702c0</image_link>
-    <price>3219000 RUB</price>
-    <sale_price>2650000 RUB</sale_price>
-    <min_price>2650000 RUB</min_price>
-    <max_price>3219000 RUB</max_price>
-    <state_of_vehicle>new</state_of_vehicle>
-    <description>Автомобиль Москвич М70, Драйв, 1.5 AMT (150 л.с.), 2026 г.</description>
-    <exterior_color>Серый</exterior_color>
-    <mileage>
-      <value>0</value>
-      <unit>KM</unit>
-    </mileage>
-    <vin>EELW94U90TG157090</vin>
-    <availability>в наличии</availability>
-    <vehicle_type>car_truck</vehicle_type>
-  </item>
-  <item>
     <id>EELW94U92TG138248</id>
     <link>https://cars.moskvich-samara.ru/cars/moskvich-m70-15-amt-150-hp-adventure-white-2026/</link>
     <brand>Москвич</brand>
