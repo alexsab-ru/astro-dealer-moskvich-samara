@@ -2,19 +2,19 @@
   {
     "brand": "Москвич",
     "model": "3",
-    "price": 1454000,
-    "benefit": 586000
+    "price": 1552000,
+    "benefit": 488000
   },
   {
     "brand": "Москвич",
     "model": "М70",
-    "price": 2489000,
-    "benefit": 610000
+    "price": 2499000,
+    "benefit": 600000
   },
   {
     "brand": "Москвич",
     "model": "М90",
-    "price": 3490000,
-    "benefit": 829000
+    "price": 3719000,
+    "benefit": 600000
   }
 ]
